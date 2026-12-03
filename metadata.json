@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Resume Studio",
+  "description": "AI-powered resume analyzer featuring comprehensive resume diagnostics, personalized career recommendations, and targeted skill gap & rewrite intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
